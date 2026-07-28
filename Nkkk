@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade With Munaaf</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0b111e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 15px;
+        }
+
+        .card {
+            background: linear-gradient(180deg, #172133 0%, #111827 100%);
+            border: 1px solid #1f293d;
+            border-radius: 20px;
+            width: 100%;
+            max-width: 400px;
+            padding: 28px 20px;
+            text-align: center;
+            color: #ffffff;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+        }
+
+        .profile-wrapper {
+            margin-bottom: 20px;
+        }
+
+        .profile-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            border: 3px solid #facc15;
+            object-fit: cover;
+            background-color: #2a374e;
+        }
+
+        .title {
+            color: #facc15;
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            margin-bottom: 12px;
+            color: #ffffff;
+        }
+
+        .description {
+            color: #9ca3af;
+            font-size: 0.9rem;
+            margin-bottom: 22px;
+        }
+
+        .btn-telegram {
+            display: block;
+            width: 100%;
+            background-color: #22c55e;
+            color: #000000;
+            font-weight: 800;
+            font-size: 0.95rem;
+            text-decoration: none;
+            padding: 14px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            transition: background-color 0.2s;
+        }
+
+        .btn-telegram:hover {
+            background-color: #16a34a;
+        }
+
+        .trust-box {
+            background-color: rgba(255, 255, 255, 0.03);
+            border: 1px solid #1e2d42;
+            border-radius: 12px;
+            padding: 12px;
+            margin-bottom: 22px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .trust-box p {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            color: #e5e7eb;
+        }
+
+        .feature-list {
+            text-align: left;
+            margin-bottom: 22px;
+            padding-left: 10px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+            color: #e5e7eb;
+            font-weight: 500;
+        }
+
+        .check-icon {
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        .urgent-text {
+            color: #facc15;
+            font-size: 0.88rem;
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .sub-info {
+            color: #9ca3af;
+            font-size: 0.82rem;
+            margin-bottom: 16px;
+        }
+
+        .disclaimer {
+            color: #6b7280;
+            font-size: 0.78rem;
+            margin-bottom: 20px;
+        }
+
+        .footer {
+            color: #6b7280;
+            font-size: 0.85rem;
+        }
+
+        .footer a {
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- Profile Image -->
+        <div class="profile-wrapper">
+            <img src="your-image-filename.jpg" alt="Trade With Munaaf" class="profile-img">
+        </div>
+
+        <!-- Header -->
+        <h1 class="title">TRADE WITH MUNAAF</h1>
+        <h2 class="subtitle">NIFTY • BANKNIFTY • OPTIONS</h2>
+        <p class="description">Daily Intraday Trading Signals & Analysis</p>
+
+        <!-- CTA Button Top (Updated Link) -->
+        <a href="Https://t.me/+k3xI2311lEw4ZmU1" class="btn-telegram" target="_blank">JOIN NOW FOR FREE TELEGRAM</a>
+
+        <!-- Trust Box -->
+        <div class="trust-box">
+            <p><span class="check-icon">✔</span> Trusted by 5,000+ Traders</p>
+            <p><span class="check-icon">✔</span> Daily Consistent Setups</p>
+        </div>
+
+        <!-- Features List -->
+        <div class="feature-list">
+            <div class="feature-item">
+                <span class="check-icon">✔</span> 5–7 High Probability Trades
+            </div>
+            <div class="feature-item">
+                <span class="check-icon">✔</span> Exact Entry, SL & Target
+            </div>
+            <div class="feature-item">
+                <span class="check-icon">✔</span> Beginner Friendly Guidance
+            </div>
+            <div class="feature-item">
+                <span class="check-icon">✔</span> Live Market Updates
+            </div>
+        </div>
+
+        <!-- CTA Button Bottom (Updated Link) -->
+        <a href="Https://t.me/+k3xI2311lEw4ZmU1" class="btn-telegram" target="_blank">JOIN NOW FOR FREE TELEGRAM</a>
+
+        <!-- Urgency Info -->
+        <p class="urgent-text">⏳ Free Access Closing Soon</p>
+        <p class="sub-info">📈 Limited Seats • Active Community</p>
+        <p class="disclaimer">⚠ Market investments are subject to risk</p>
+
+        <!-- Footer -->
+        <div class="footer">
+            Powered by <a href="#">Ad Craft Agency</a>
+        </div>
+    </div>
+
+</body>
+</html>
+
